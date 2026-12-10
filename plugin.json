@@ -1,20 +1,12 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "codex-rtk-hooks",
+  "name": "agy-rtk-hooks",
+  "displayName": "RTK Hooks",
   "version": "1.0.0",
-  "description": "RTK shell command guidance through Codex PreToolUse hooks.",
-  "extensions": {
-    "com.openai": {
-      "name": "codex-rtk-hooks",
-      "version": "1.0.0",
-      "description": "RTK shell command guidance through Codex PreToolUse hooks.",
-      "skills": "./skills/",
-      "hooks": "./hooks/hooks.json",
-      "interface": {
-        "displayName": "Codex RTK Hooks",
-        "shortDescription": "RTK command guidance for Codex",
-        "category": "Productivity"
-      }
-    }
-  }
+  "description": "RTK shell command optimization through Antigravity PreToolUse hooks and skill guidance.",
+  "author": "Local DSH adaptation",
+  "suggestedPrompts": [
+    "Use RTK wrappers to reduce verbose git and test output",
+    "Check whether rtk is available on PATH",
+    "Diagnose RTK hook command rewrites"
+  ]
 }
